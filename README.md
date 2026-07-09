@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Ranjan
-- 👀 I’m interested in biology and data especially in ecology and ecosystem dynamics. 
+- 👀 I’m interested in biology and data.
 - 🌱 I did my masters in urban ecology and also learning statistics and programming.
 - 💞️ I’m looking to collaborate on biodiversity conservation projects
 - 📫 Reach me through email: ranjandahal75@gmail.com
