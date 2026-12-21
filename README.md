@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Ranjan
-- 👀 I’m interested in biology and data.
-- 🌱 I did my masters in urban ecology.
+- 👀 I love working in biology and data.
+- 🌱 I did my masters in small mammal ecology.
 - 💞️ I’m looking to collaborate on biodiversity conservation projects.
 - 📫 Reach me through email: ranjandahal75@gmail.com
 
